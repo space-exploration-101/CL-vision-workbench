@@ -2,7 +2,7 @@
 
 先读 [CONTEXT](CONTEXT.md) 与根 [AGENTS](../../AGENTS.md)。本页不要求加载全部任务卡。
 
-任务卡维护步骤与门禁，任务描述使用[统一模板入口](../AGENT_GUIDE.md#统一模板入口)；工具选型查[身份总索引](../../tools/README.md)，脚本存在不表示允许执行。
+任务卡维护步骤与门禁。飞书任务使用[接单与回填流程](../AGENT_GUIDE.md#task-handoff)，其他任务也可使用[统一模板入口](../AGENT_GUIDE.md#统一模板入口)。工具选型查[身份总索引](../../tools/README.md)，脚本存在不表示允许执行。
 
 人类按任务选择路线可读[日常平台运维](../operations/README.md)；Agent 直接选择下表单张卡。动态事实查[来源表](../platform/SOURCES.md)，不从操作示例或历史报告推断实时状态。
 

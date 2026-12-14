@@ -10,7 +10,8 @@
 
 | 读者或目标 | 入口 |
 |---|---|
-| 第一次接手、没有算法背景 | [新人交接与首次任务](docs/HANDOFF.md) · [飞书团队入口](https://jcnsicm0pivq.feishu.cn/wiki/EqLvwYKmfi9bMgkQfZncjb6snib) |
+| 了解团队知识、当前进度与待办 | [飞书团队首页](https://jcnsicm0pivq.feishu.cn/wiki/EqLvwYKmfi9bMgkQfZncjb6snib) |
+| 第一次接手技术资料 | [新人交接手册](docs/HANDOFF.md) · [核验两份交接文件](docs/HANDOFF.md#first-task) · [读懂 500 张图的模型对比](docs/HANDOFF.md#engineering-review) |
 | 理解图像、神经网络与量化 | [项目基础知识](docs/class-21/knowledge/01_YOLO_Gray1与量化基础.md)、[详细入门](docs/reference/VISION_MODEL_QUANTIZATION_FPGA_PRIMER.md) |
 | 查看21类地标模型、数据与实验结论 | [21 类项目](docs/class-21/README.md) |
 | 查看地球、月球两类数据与实验 | [Earth_Moon 专题](docs/Earth_Moon/README.md) |

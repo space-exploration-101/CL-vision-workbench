@@ -23,9 +23,9 @@
 
 | 内容 | 维护位置与时机 |
 |---|---|
-| 架构、数据和业务规则、模型与平台事实、Agent 卡片、证据和历史 | 在 GitHub 按[来源表](platform/SOURCES.md)修改对应正文，PR 中给出原始依据与验证结果。合并入 `main` 后生效。 |
-| 新人导航、协作约定、发布状态 | 在[团队飞书首页](https://jcnsicm0pivq.feishu.cn/wiki/EqLvwYKmfi9bMgkQfZncjb6snib)维护。GitHub 的[新人手册](HANDOFF.md)随仓库版本给出任务步骤。在飞书标明待合并 PR 与生效版本，合并后将试读链接改为主分支并回读。 |
-| 范围或门槛有分歧 | 保留原记录，按[疑点表](platform/OPEN_QUESTIONS.md)写明双方来源、差异、需谁确认和所需证据。等维护者给出版本或业务决定后，先更新正文，再同步两端入口。受限资料沿用原访问范围。 |
+| 机器接口、技术规则、模型与平台事实、Agent 任务卡和实验依据 | 在 GitHub 按[来源表](platform/SOURCES.md)修改对应正文，PR 中给出原始依据与验证结果。合并入 `main` 后生效。 |
+| 项目背景与业务需求、操作讲解、会议、决策和工作进度 | 在[团队飞书首页](https://jcnsicm0pivq.feishu.cn/wiki/EqLvwYKmfi9bMgkQfZncjb6snib)及其子页维护。会议页保留原日期和当时的计划，工作项按验收证据更新状态。团队内部材料按原权限保存。GitHub 的[新人手册](HANDOFF.md)随仓库版本给出任务步骤。在飞书标明待合并 PR 与生效版本，合并后将试读链接改为主分支并回读。 |
+| 范围或门槛有分歧 | 保留原记录，按[疑点表](platform/OPEN_QUESTIONS.md)写明双方来源、差异、需谁确认和所需证据。等维护者给出版本或业务决定后，先更新对应正文，再同步两端入口。具体任务可用[接单与回填流程](AGENT_GUIDE.md#task-handoff)核对。 |
 
 ## 2026-12-14 首次任务试读
 

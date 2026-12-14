@@ -12,6 +12,7 @@
 
 | 问题 | 入口 |
 |---|---|
+| 飞书任务要求什么、如何交回结论 | 从[团队知识与进度首页](https://jcnsicm0pivq.feishu.cn/wiki/EqLvwYKmfi9bMgkQfZncjb6snib)取得任务说明，按[接单与回填流程](../AGENT_GUIDE.md#task-handoff)核对输入 |
 | 主机、服务地址和路径 | [HOSTS](topics/HOSTS.md) |
 | 开发、运行、恢复源码区别 | [REPOSITORIES](topics/REPOSITORIES.md) |
 | 固定模型身份与相关实验 | [MODEL_BASELINE](topics/MODEL_BASELINE.md) |
