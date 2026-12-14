@@ -4,14 +4,7 @@
 
 ## 当前结论
 
-依据 9 月 20 日至 10 月 18 日已有记录整理；本次未重新运行实验。
-
-- 冻结模型使用 `pose21-gray1-1280-m-v1`，共 26,794 张图；输入 `[B,1,1280,1280]`（批量、通道、高、宽）。
-- 已完成 6,600 张 PT test 和 462 张量化对比。最终 W8A16 只量化权重，激活保持 FP16；软件八阶段交付完成。
-- 500 张工程测试已有 PT/ONNX 结果，存在训练场景重叠；逐层软件参考已生成。
-- 真实 FPGA 精度与 6,600 张量化 ONNX 全量回归仍待验收。
-- 四类镜像与对应源码已 NAS 归档；完整恢复仍为 `PARTIAL`。最新 main 与运行目录不同，详见[源码身份](../agent/topics/REPOSITORIES.md)。
-- 未来数据更新地标点并更换来源，旧标签两个关键点重合的限制不能延续成新数据的验收结论。
+冻结模型的身份、实验范围和原始依据见[模型基线](../agent/topics/MODEL_BASELINE.md)。引用结果前，先核对[数据说明](knowledge/02_21类目标数据与输入预处理.md)中的数据版本与点位语义，再核对[报告索引](reports/current/README.md)中的样本与统计口径。候选模型采用的评价约定和剩余业务问题单列于[知识库](knowledge/README.md)。
 
 ## 按问题阅读
 
@@ -21,7 +14,7 @@
 | 查模型层、输入输出、FPGA 数据布局 | [架构](architecture/README.md) |
 | 查某个结果的样本、指标、限制 | [实验报告](reports/README.md) |
 | 查模型、测试结果、逐层参考等原始附件 | [正式附件](../../outputs/class-21/README.md) |
-| 查镜像、NAS、恢复与 5090 TODO 计划 | [平台说明](../platform/README.md)中的 01–06 |
+| 查镜像、NAS、恢复与 5090 TODO 计划 | [平台说明](../platform/README.md)中的 01–03 |
 | 日常平台运维 | [平台 operations](../operations/README.md) |
 | 模型相关任务与既有执行证据入口 | [专题 operations](operations/README.md) |
 | Agent 只需固定模型/数据身份 | [模型基线](../agent/topics/MODEL_BASELINE.md) |

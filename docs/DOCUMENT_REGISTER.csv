@@ -1,0 +1,270 @@
+﻿来源（仓库相对路径）,适用章节或批次,主题,状态,判断依据,目标位置（仓库相对路径）
+AGENTS.md,目录约束,根目录执行规则与权限边界,现行,根 AGENTS.md 及上级目录规则限定读取范围、原件保护和操作授权,AGENTS.md
+README.md,导航、模板或维护规则,项目入口与目录分工,现行,docs/platform/SOURCES.md 与根 AGENTS.md 约定人类、Agent 和平台正文职责,README.md
+docs/AGENTS.md,目录约束,文档维护规则,现行,根 AGENTS.md 及上级目录规则限定读取范围、原件保护和操作授权,docs/AGENTS.md
+docs/AGENT_GUIDE.md,导航、模板或维护规则,如何使用 Agent 维护量化平台,现行,docs/platform/SOURCES.md 与根 AGENTS.md 约定人类、Agent 和平台正文职责,docs/AGENT_GUIDE.md
+docs/Earth_Moon/AGENTS.md,目录约束,地月两类材料维护,现行,根 AGENTS.md 及上级目录规则限定读取范围、原件保护和操作授权,docs/Earth_Moon/AGENTS.md
+docs/Earth_Moon/README.md,两类专题、对应实验或材料,地球、月球两类专题（Earth_Moon）,现行,docs/Earth_Moon/README.md 11.13 迁移决定与 SHA256SUMS.20261113；实验仅限 10.18–25,docs/Earth_Moon/README.md
+docs/Earth_Moon/reports/20261028_地月两类_dataset3-8_数据集与实验过程记录.md,两类专题、对应实验或材料,地月两类 dataset3～dataset8 数据集与实验过程记录,现行,docs/Earth_Moon/README.md 11.13 迁移决定与 SHA256SUMS.20261113；实验仅限 10.18–25,docs/Earth_Moon/reports/20261028_地月两类_dataset3-8_数据集与实验过程记录.md
+docs/Earth_Moon/reports/README.md,两类专题、对应实验或材料,地月两类实验报告,现行,docs/Earth_Moon/README.md 11.13 迁移决定与 SHA256SUMS.20261113；实验仅限 10.18–25,docs/Earth_Moon/reports/README.md
+docs/Earth_Moon/sources/README.md,两类专题、对应实验或材料,地月两类原始材料,现行,docs/Earth_Moon/README.md 11.13 迁移决定与 SHA256SUMS.20261113；实验仅限 10.18–25,docs/Earth_Moon/sources/README.md
+docs/Earth_Moon/sources/csw/dataset3_8_experiment_notes.md,两类专题、对应实验或材料,dataset3～dataset8 地月检测与关键点实验笔记,现行,docs/Earth_Moon/README.md 11.13 迁移决定与 SHA256SUMS.20261113；实验仅限 10.18–25,docs/Earth_Moon/sources/csw/dataset3_8_experiment_notes.md
+docs/Earth_Moon/sources/csw/dataset3_8_experiment_notes.md,笔记的远端附件现状,dataset3～dataset8 地月检测与关键点实验笔记,待核实,docs/Earth_Moon/sources/README.md：10.26 曾查服务器附件；本地未下载,docs/Earth_Moon/sources/README.md
+docs/HANDOFF.md,导航、模板或维护规则,新人交接手册,现行,docs/platform/SOURCES.md 与根 AGENTS.md 约定人类、Agent 和平台正文职责,docs/HANDOFF.md
+docs/README.md,导航、模板或维护规则,文档导航,现行,docs/platform/SOURCES.md 与根 AGENTS.md 约定人类、Agent 和平台正文职责,docs/README.md
+docs/VERSION_CONTROL.md,克隆、跟踪与发布,本机资料的 Git 版本管理,现行,.gitignore、.gitattributes 及实际 Git 跟踪清单；无 LFS 规则,docs/VERSION_CONTROL.md
+docs/agent/AGENTS.md,目录约束,Agent 文档范围,现行,根 AGENTS.md 及上级目录规则限定读取范围、原件保护和操作授权,docs/agent/AGENTS.md
+docs/agent/CONTEXT.md,按主题查证据与日期,Agent 最小上下文,现行,docs/platform/SOURCES.md 与 docs/agent/RUNBOOK.md 的职责分工,docs/agent/CONTEXT.md
+docs/agent/README.md,导航、模板或维护规则,Agent 阅读入口,现行,docs/platform/SOURCES.md 与根 AGENTS.md 约定人类、Agent 和平台正文职责,docs/agent/README.md
+docs/agent/RUNBOOK.md,导航、模板或维护规则,任务到操作卡与验收标准,现行,根 AGENTS.md 规定必读顺序，任务卡维护门禁,docs/agent/RUNBOOK.md
+docs/agent/tasks/BACKUP.md,任务触发、授权、步骤及验收,NAS、归档与清理,现行,docs/agent/RUNBOOK.md 与 AGENTS.md 共同限定适用任务与授权,docs/agent/tasks/BACKUP.md
+docs/agent/tasks/DIAGNOSTICS.md,任务触发、授权、步骤及验收,只读诊断,现行,docs/agent/RUNBOOK.md 与 AGENTS.md 共同限定适用任务与授权,docs/agent/tasks/DIAGNOSTICS.md
+docs/agent/tasks/DOCUMENTATION.md,任务触发、授权、步骤及验收,文档维护任务卡,现行,docs/agent/RUNBOOK.md 与 AGENTS.md 共同限定适用任务与授权,docs/agent/tasks/DOCUMENTATION.md
+docs/agent/tasks/EVALUATION.md,任务触发、授权、步骤及验收,模型评估与 FPGA 对比,现行,docs/agent/RUNBOOK.md 与 AGENTS.md 共同限定适用任务与授权,docs/agent/tasks/EVALUATION.md
+docs/agent/tasks/README.md,任务触发、授权、步骤及验收,按任务执行,现行,docs/agent/RUNBOOK.md 与 AGENTS.md 共同限定适用任务与授权,docs/agent/tasks/README.md
+docs/agent/tasks/SERVICE.md,任务触发、授权、步骤及验收,服务启动与重启,现行,docs/agent/RUNBOOK.md 与 AGENTS.md 共同限定适用任务与授权,docs/agent/tasks/SERVICE.md
+docs/agent/topics/BACKUPS.md,按主题查证据与日期,备份事实入口,现行,docs/platform/SOURCES.md 与 docs/agent/RUNBOOK.md 的职责分工,docs/agent/topics/BACKUPS.md
+docs/agent/topics/HOSTS.md,按主题查证据与日期,主机、服务和路径,现行,docs/platform/SOURCES.md 与 docs/agent/RUNBOOK.md 的职责分工,docs/agent/topics/HOSTS.md
+docs/agent/topics/MODEL_BASELINE.md,按主题查证据与日期,模型与实验基线,现行,docs/platform/SOURCES.md 与 docs/agent/RUNBOOK.md 的职责分工,docs/agent/topics/MODEL_BASELINE.md
+docs/agent/topics/README.md,按主题查证据与日期,按需事实,现行,docs/platform/SOURCES.md 与 docs/agent/RUNBOOK.md 的职责分工,docs/agent/topics/README.md
+docs/agent/topics/REPOSITORIES.md,工作区身份与用途,源码版本与工作区,现行,10.18/20 分支、固定提交、10.28–29 发布差异来自相应执行记录,docs/agent/topics/REPOSITORIES.md
+docs/agent/topics/REPOSITORIES.md,更名时无远程、10.18 的干净状态,源码版本与工作区,历史,docs/VERSION_CONTROL.md 与候选发布记录更新了适用时间；保留当日身份,docs/agent/topics/REPOSITORIES.md
+docs/archive/2026-04-cam2000-prototype/README.md,原日期及主题见路径和归档索引,docs/archive/2026-04-cam2000-prototype 目录说明,历史,docs/archive/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/README.md
+docs/archive/2026-09-class21-migration-source-docs/00_21类模型从R-only三通道到Gray1单通道演进说明.md,原日期及主题见路径和归档索引,00_21类模型从R-only三通道到Gray1单通道演进说明,历史,docs/archive/2026-09-class21-migration-source-docs/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-class21-migration-source-docs/README.md
+docs/archive/2026-09-class21-migration-source-docs/21类Gray1环境数据与代码备份计划.md,原日期及主题见路径和归档索引,21类Gray1环境数据与代码备份计划,历史,docs/archive/2026-09-class21-migration-source-docs/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-class21-migration-source-docs/README.md
+docs/archive/2026-09-class21-migration-source-docs/21类灰度图模型量化与cam2000性能测试计划.md,原日期及主题见路径和归档索引,21类灰度图模型量化与cam2000性能测试计划,历史,docs/archive/2026-09-class21-migration-source-docs/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-class21-migration-source-docs/README.md
+docs/archive/2026-09-class21-migration-source-docs/21类灰度图正式训练计划.md,原日期及主题见路径和归档索引,21类灰度图正式训练计划,历史,docs/archive/2026-09-class21-migration-source-docs/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-class21-migration-source-docs/README.md
+docs/archive/2026-09-class21-migration-source-docs/21类灰度图独立test评估报告.md,原日期及主题见路径和归档索引,21类灰度图独立test评估报告,历史,docs/archive/2026-09-class21-migration-source-docs/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-class21-migration-source-docs/README.md
+docs/archive/2026-09-class21-migration-source-docs/21类灰度图训练数据预处理.md,原日期及主题见路径和归档索引,21类灰度图训练数据预处理,历史,docs/archive/2026-09-class21-migration-source-docs/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-class21-migration-source-docs/README.md
+docs/archive/2026-09-class21-migration-source-docs/Gray1少解码工作集缓存思路.md,原日期及主题见路径和归档索引,Gray1少解码工作集缓存思路,历史,docs/archive/2026-09-class21-migration-source-docs/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-class21-migration-source-docs/README.md
+docs/archive/2026-09-class21-migration-source-docs/README.md,原日期及主题见路径和归档索引,docs/archive/2026-09-class21-migration-source-docs 目录说明,历史,docs/archive/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/README.md
+docs/archive/2026-09-class21-transition/AGENTS.md,目录约束,docs/archive/2026-09-class21-transition 目录规则,现行,根 AGENTS.md 及上级目录规则限定读取范围、原件保护和操作授权,docs/archive/2026-09-class21-transition/AGENTS.md
+docs/archive/2026-09-class21-transition/HISTORICAL_TRANSITION_EXPERIMENTS.md,原日期及主题见路径和归档索引,HISTORICAL_TRANSITION_EXPERIMENTS,历史,docs/archive/2026-09-class21-transition/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-class21-transition/README.md
+docs/archive/2026-09-class21-transition/README.md,原日期及主题见路径和归档索引,docs/archive/2026-09-class21-transition 目录说明,历史,docs/archive/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/README.md
+docs/archive/2026-09-gray1-blocked-backup-run/README.md,原日期及主题见路径和归档索引,docs/archive/2026-09-gray1-blocked-backup-run 目录说明,历史,docs/archive/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/README.md
+docs/archive/2026-09-gray1-predictor-test-eval/README.md,原日期及主题见路径和归档索引,docs/archive/2026-09-gray1-predictor-test-eval 目录说明,历史,docs/archive/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/README.md
+docs/archive/2026-09-gray1-quant-env/README.md,原日期及主题见路径和归档索引,docs/archive/2026-09-gray1-quant-env 目录说明,历史,docs/archive/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/README.md
+docs/archive/2026-09-gray1-quant-env/raw/README.md,原日期及主题见路径和归档索引,docs/archive/2026-09-gray1-quant-env/raw 目录说明,历史,docs/archive/2026-09-gray1-quant-env/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-gray1-quant-env/README.md
+docs/archive/2026-09-gray1-quant-env/raw/src/quantitize-platform/pipeline/FLOW.md,原日期及主题见路径和归档索引,FLOW,历史,docs/archive/2026-09-gray1-quant-env/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-gray1-quant-env/README.md
+docs/archive/2026-09-gray1-quant-env/raw/src/quantitize-platform/pipeline/runner/docs/ZIP_UPLOAD_README.md,原日期及主题见路径和归档索引,ZIP_UPLOAD_README,历史,docs/archive/2026-09-gray1-quant-env/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-gray1-quant-env/README.md
+docs/archive/2026-09-gray1-step15-checkpoint/README.md,原日期及主题见路径和归档索引,docs/archive/2026-09-gray1-step15-checkpoint 目录说明,历史,docs/archive/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/README.md
+docs/archive/2026-09-gray1-training-workflow-history/README.md,原日期及主题见路径和归档索引,docs/archive/2026-09-gray1-training-workflow-history 目录说明,历史,docs/archive/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/README.md
+docs/archive/2026-09-gray1-training-workflow-history/agent-plan-chenshiwen-yolo-env-and-remote-data-workflow.md,原日期及主题见路径和归档索引,agent-plan-chenshiwen-yolo-env-and-remote-data-workflow,历史,docs/archive/2026-09-gray1-training-workflow-history/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-gray1-training-workflow-history/README.md
+docs/archive/2026-09-gray1-training-workflow-history/agent-runbook-ywang-yolo-gray1-training-workflow.md,原日期及主题见路径和归档索引,agent-runbook-ywang-yolo-gray1-training-workflow,历史,docs/archive/2026-09-gray1-training-workflow-history/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-gray1-training-workflow-history/README.md
+docs/archive/2026-09-gray1-training-workflow-history/chenshiwen-yolov8-pose-21-landmarks.md,原日期及主题见路径和归档索引,chenshiwen-yolov8-pose-21-landmarks,历史,docs/archive/2026-09-gray1-training-workflow-history/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-gray1-training-workflow-history/README.md
+docs/archive/2026-09-gray1-training-workflow-history/human-runbook-h200-nas-automount.md,原日期及主题见路径和归档索引,human-runbook-h200-nas-automount,历史,docs/archive/2026-09-gray1-training-workflow-history/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-gray1-training-workflow-history/README.md
+docs/archive/2026-09-gray1-workflow-smoke/END_TO_END_QUICKSTART.md,原日期及主题见路径和归档索引,END_TO_END_QUICKSTART,历史,docs/archive/2026-09-gray1-workflow-smoke/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-gray1-workflow-smoke/README.md
+docs/archive/2026-09-gray1-workflow-smoke/EXECUTION_RECORD.md,原日期及主题见路径和归档索引,EXECUTION_RECORD,历史,docs/archive/2026-09-gray1-workflow-smoke/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-gray1-workflow-smoke/README.md
+docs/archive/2026-09-gray1-workflow-smoke/README.md,原日期及主题见路径和归档索引,docs/archive/2026-09-gray1-workflow-smoke 目录说明,历史,docs/archive/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/README.md
+docs/archive/2026-09-gray1-workflow-smoke/RUNBOOK.md,原日期及主题见路径和归档索引,RUNBOOK,历史,docs/archive/2026-09-gray1-workflow-smoke/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-gray1-workflow-smoke/README.md
+docs/archive/2026-09-gray1-workflow-smoke/WORKFLOW_README.md,原日期及主题见路径和归档索引,WORKFLOW_README,历史,docs/archive/2026-09-gray1-workflow-smoke/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-gray1-workflow-smoke/README.md
+docs/archive/2026-09-grayprep-performance-step5-14/README.md,原日期及主题见路径和归档索引,docs/archive/2026-09-grayprep-performance-step5-14 目录说明,历史,docs/archive/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/README.md
+docs/archive/2026-09-grayprep-performance-step5-14/raw/20260911-104349_opencv_thread_scan_lean_n840.md,原日期及主题见路径和归档索引,20260911-104349_opencv_thread_scan_lean_n840,历史,docs/archive/2026-09-grayprep-performance-step5-14/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-grayprep-performance-step5-14/README.md
+docs/archive/2026-09-grayprep-performance-step5-14/raw/PERFORMANCE_REPORT.md,原日期及主题见路径和归档索引,PERFORMANCE_REPORT,历史,docs/archive/2026-09-grayprep-performance-step5-14/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-grayprep-performance-step5-14/README.md
+docs/archive/2026-09-h200-worktree-retirement/README.md,原日期及主题见路径和归档索引,docs/archive/2026-09-h200-worktree-retirement 目录说明,历史,docs/archive/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/README.md
+docs/archive/2026-09-h200-worktree-retirement/raw/docs/archive/README.md,原日期及主题见路径和归档索引,docs/archive/2026-09-h200-worktree-retirement/raw/docs/archive 目录说明,历史,docs/archive/2026-09-h200-worktree-retirement/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-h200-worktree-retirement/README.md
+docs/archive/2026-09-h200-worktree-retirement/raw/docs/archive/project-root-legacy/AGENT_CONTEXT.md,原日期及主题见路径和归档索引,AGENT_CONTEXT,历史,docs/archive/2026-09-h200-worktree-retirement/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-h200-worktree-retirement/README.md
+docs/archive/2026-09-h200-worktree-retirement/raw/docs/archive/project-root-legacy/BACKUP_STATUS.md,原日期及主题见路径和归档索引,BACKUP_STATUS,历史,docs/archive/2026-09-h200-worktree-retirement/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-h200-worktree-retirement/README.md
+docs/archive/2026-09-h200-worktree-retirement/raw/docs/archive/project-root-legacy/H200_RECOVERY.md,原日期及主题见路径和归档索引,H200_RECOVERY,历史,docs/archive/2026-09-h200-worktree-retirement/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-h200-worktree-retirement/README.md
+docs/archive/2026-09-h200-worktree-retirement/raw/docs/archive/project-root-legacy/h200-device.md,原日期及主题见路径和归档索引,h200-device,历史,docs/archive/2026-09-h200-worktree-retirement/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-h200-worktree-retirement/README.md
+docs/archive/2026-09-h200-worktree-retirement/raw/docs/archive/project-root-legacy/h200-migration.md,原日期及主题见路径和归档索引,h200-migration,历史,docs/archive/2026-09-h200-worktree-retirement/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-h200-worktree-retirement/README.md
+docs/archive/2026-09-h200-worktree-retirement/raw/docs/archive/project-root-legacy/migration.md,原日期及主题见路径和归档索引,migration,历史,docs/archive/2026-09-h200-worktree-retirement/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-h200-worktree-retirement/README.md
+docs/archive/2026-09-h200-worktree-retirement/raw/docs/archive/project-root-legacy/network.md,原日期及主题见路径和归档索引,network,历史,docs/archive/2026-09-h200-worktree-retirement/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-h200-worktree-retirement/README.md
+docs/archive/2026-09-local-artifact-cleanup/README.md,原日期及主题见路径和归档索引,docs/archive/2026-09-local-artifact-cleanup 目录说明,历史,docs/archive/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/README.md
+docs/archive/2026-09-local-artifact-cleanup/documents/[20260302]计算单元软件系统设计_源稿.pdf,原日期及主题见路径和归档索引,[20260302]计算单元软件系统设计_源稿,历史,docs/archive/2026-09-local-artifact-cleanup/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-local-artifact-cleanup/README.md
+docs/archive/2026-09-local-artifact-cleanup/documents/[20260911]计算单元图像处理软件需求规格说明_修订版.docx,原日期及主题见路径和归档索引,[20260911]计算单元图像处理软件需求规格说明_修订版,历史,docs/archive/2026-09-local-artifact-cleanup/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-local-artifact-cleanup/README.md
+docs/archive/2026-09-local-artifact-cleanup/documents/[20260916]计算单元软件系统设计_最终候选稿.docx,原日期及主题见路径和归档索引,[20260916]计算单元软件系统设计_最终候选稿,历史,docs/archive/2026-09-local-artifact-cleanup/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-local-artifact-cleanup/README.md
+docs/archive/2026-09-local-artifact-cleanup/documents/[20260916]计算单元软件系统设计_最终候选稿.pdf,原日期及主题见路径和归档索引,[20260916]计算单元软件系统设计_最终候选稿,历史,docs/archive/2026-09-local-artifact-cleanup/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-local-artifact-cleanup/README.md
+docs/archive/2026-09-local-artifact-cleanup/evidence/gray1/step8b/README-RESTORE.md,原日期及主题见路径和归档索引,README-RESTORE,历史,docs/archive/2026-09-local-artifact-cleanup/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-local-artifact-cleanup/README.md
+docs/archive/2026-09-migration/AGENT_CONTEXT-legacy.md,原日期及主题见路径和归档索引,AGENT_CONTEXT-legacy,历史,docs/archive/2026-09-migration/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-migration/README.md
+docs/archive/2026-09-migration/H200_RECOVERY-legacy.md,原日期及主题见路径和归档索引,H200_RECOVERY-legacy,历史,docs/archive/2026-09-migration/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-migration/README.md
+docs/archive/2026-09-migration/README.md,原日期及主题见路径和归档索引,docs/archive/2026-09-migration 目录说明,历史,docs/archive/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/README.md
+docs/archive/2026-09-migration/backup/BACKUP_STATUS.md,原日期及主题见路径和归档索引,BACKUP_STATUS,历史,docs/archive/2026-09-migration/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-migration/README.md
+docs/archive/2026-09-migration/h200-device.md,原日期及主题见路径和归档索引,h200-device,历史,docs/archive/2026-09-migration/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-migration/README.md
+docs/archive/2026-09-migration/h200-migration.md,原日期及主题见路径和归档索引,h200-migration,历史,docs/archive/2026-09-migration/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-migration/README.md
+docs/archive/2026-09-migration/migration.md,原日期及主题见路径和归档索引,migration,历史,docs/archive/2026-09-migration/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-migration/README.md
+docs/archive/2026-09-migration/network.md,原日期及主题见路径和归档索引,network,历史,docs/archive/2026-09-migration/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-migration/README.md
+docs/archive/2026-09-migration/server-migration.md,原日期及主题见路径和归档索引,server-migration,历史,docs/archive/2026-09-migration/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-migration/README.md
+docs/archive/2026-09-performance/PERFORMANCE_OPTIMIZATION_FINAL_20260903.md,原日期及主题见路径和归档索引,PERFORMANCE_OPTIMIZATION_FINAL_20260903,历史,docs/archive/2026-09-performance/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-performance/README.md
+docs/archive/2026-09-performance/README.md,原日期及主题见路径和归档索引,docs/archive/2026-09-performance 目录说明,历史,docs/archive/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/README.md
+docs/archive/2026-09-sim-train-fpga-doc/QP-TS-2026-001_V1.0.docx,原日期及主题见路径和归档索引,QP-TS-2026-001_V1.0,历史,docs/archive/2026-09-sim-train-fpga-doc/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-sim-train-fpga-doc/README.md
+docs/archive/2026-09-sim-train-fpga-doc/QP-TS-2026-001_V2.0.docx,原日期及主题见路径和归档索引,QP-TS-2026-001_V2.0,历史,docs/archive/2026-09-sim-train-fpga-doc/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-sim-train-fpga-doc/README.md
+docs/archive/2026-09-sim-train-fpga-doc/QP-TS-2026-001_V2.1.docx,原日期及主题见路径和归档索引,QP-TS-2026-001_V2.1,历史,docs/archive/2026-09-sim-train-fpga-doc/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-sim-train-fpga-doc/README.md
+docs/archive/2026-09-sim-train-fpga-doc/README.md,原日期及主题见路径和归档索引,docs/archive/2026-09-sim-train-fpga-doc 目录说明,历史,docs/archive/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/README.md
+docs/archive/2026-09-standardization-work-packages/README.md,原日期及主题见路径和归档索引,docs/archive/2026-09-standardization-work-packages 目录说明,历史,docs/archive/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/README.md
+docs/archive/2026-09-standardization-work-packages/design/AGENT_WORKFLOW_20260912.md,原日期及主题见路径和归档索引,AGENT_WORKFLOW_20260912,历史,docs/archive/2026-09-standardization-work-packages/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-standardization-work-packages/README.md
+docs/archive/2026-09-standardization-work-packages/design/README_20260912.md,原日期及主题见路径和归档索引,README_20260912,历史,docs/archive/2026-09-standardization-work-packages/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-standardization-work-packages/README.md
+docs/archive/2026-09-standardization-work-packages/status/WORK_BOARD_20260912_1422.md,原日期及主题见路径和归档索引,WORK_BOARD_20260912_1422,历史,docs/archive/2026-09-standardization-work-packages/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-standardization-work-packages/README.md
+docs/archive/2026-09-standardization-work-packages/status/WORK_BOARD_20260916_2243.md,原日期及主题见路径和归档索引,WORK_BOARD_20260916_2243,历史,docs/archive/2026-09-standardization-work-packages/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-standardization-work-packages/README.md
+docs/archive/2026-09-standardization-work-packages/wp08a/WP08_A_PC_TEST_PACKAGE.md,原日期及主题见路径和归档索引,WP08_A_PC_TEST_PACKAGE,历史,docs/archive/2026-09-standardization-work-packages/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/2026-09-standardization-work-packages/README.md
+docs/archive/2026-10-artifact-relocation/AGENTS.md,目录约束,docs/archive/2026-10-artifact-relocation 目录规则,现行,根 AGENTS.md 及上级目录规则限定读取范围、原件保护和操作授权,docs/archive/2026-10-artifact-relocation/AGENTS.md
+docs/archive/2026-10-artifact-relocation/README.md,原日期及主题见路径和归档索引,docs/archive/2026-10-artifact-relocation 目录说明,历史,docs/archive/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/README.md
+docs/archive/2026-10-attachment-closeout/README.md,原日期及主题见路径和归档索引,docs/archive/2026-10-attachment-closeout 目录说明,历史,docs/archive/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/README.md
+docs/archive/2026-10-current-docs/README.md,原日期及主题见路径和归档索引,docs/archive/2026-10-current-docs 目录说明,历史,docs/archive/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/README.md
+docs/archive/2026-10-documentation-baseline-20261019-185246/AGENTS.md,目录约束,docs/archive/2026-10-documentation-baseline-20261019-185246 目录规则,现行,根 AGENTS.md 及上级目录规则限定读取范围、原件保护和操作授权,docs/archive/2026-10-documentation-baseline-20261019-185246/AGENTS.md
+docs/archive/2026-10-documentation-baseline-20261019-185246/README.md,原日期及主题见路径和归档索引,docs/archive/2026-10-documentation-baseline-20261019-185246 目录说明,历史,docs/archive/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/README.md
+docs/archive/2026-10-documentation-consolidation/README.md,原日期及主题见路径和归档索引,docs/archive/2026-10-documentation-consolidation 目录说明,历史,docs/archive/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/README.md
+docs/archive/2026-10-final-handoff/README.md,原日期及主题见路径和归档索引,docs/archive/2026-10-final-handoff 目录说明,历史,docs/archive/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/README.md
+docs/archive/2026-10-operations-history/CLOSEOUT.md,原位保留决策,CLOSEOUT,现行,第 5 阶段收尾确认取代此前待补移动清单的状态,docs/class-21/operations/runs/README.md
+docs/archive/2026-10-operations-history/README.md,原日期及主题见路径和归档索引,docs/archive/2026-10-operations-history 目录说明,历史,docs/archive/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/README.md
+docs/archive/2026-10-platform-docs/README.md,原日期及主题见路径和归档索引,docs/archive/2026-10-platform-docs 目录说明,历史,docs/archive/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/README.md
+docs/archive/2026-10-platform-renumber/README.md,10.20 编号变更依据,平台 04–06 到 01–03 的编号映射,现行,docs/platform/README.md 引用 10.20 用户确认与精确映射；仅该决策沿用,docs/platform/README.md
+docs/archive/2026-10-tools-templates/README.md,原日期及主题见路径和归档索引,docs/archive/2026-10-tools-templates 目录说明,历史,docs/archive/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/README.md
+docs/archive/2026-10-workbench-rename/README.md,原日期及主题见路径和归档索引,docs/archive/2026-10-workbench-rename 目录说明,历史,docs/archive/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/README.md
+docs/archive/2026-10-workbench-rename/RENAME_COMPLETION.md,10.20 更名核验,RENAME_COMPLETION,现行,docs/agent/topics/HOSTS.md 引用该记录确认本机新根；旧路径仅供映射,docs/agent/topics/HOSTS.md
+docs/archive/AGENTS.md,目录约束,docs/archive 目录规则,现行,根 AGENTS.md 及上级目录规则限定读取范围、原件保护和操作授权,docs/archive/AGENTS.md
+docs/archive/OCTOBER_CONTEXT.md,原日期及主题见路径和归档索引,OCTOBER_CONTEXT,历史,docs/archive/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/README.md
+docs/archive/README.md,主题索引及迁移映射,docs/archive 目录说明,现行,AGENTS.md 要求从外层归档追溯，原文与旧命令保留日期,docs/archive/README.md
+docs/archive/SEPTEMBER_CONTEXT.md,原日期及主题见路径和归档索引,SEPTEMBER_CONTEXT,历史,docs/archive/README.md；依外层索引按原批次保留，现行操作按任务卡,docs/archive/README.md
+docs/class-21/AGENTS.md,目录约束,21 类专题维护,现行,根 AGENTS.md 及上级目录规则限定读取范围、原件保护和操作授权,docs/class-21/AGENTS.md
+docs/class-21/README.md,21 类模型专题、规则或证据导航,21 类 Gray1 项目,现行,docs/class-21/AGENTS.md、docs/platform/SOURCES.md 按模型/数据身份区分专题和平台,docs/class-21/README.md
+docs/class-21/architecture/AGENTS.md,目录约束,架构资料维护,现行,根 AGENTS.md 及上级目录规则限定读取范围、原件保护和操作授权,docs/class-21/architecture/AGENTS.md
+docs/class-21/architecture/Pose21_Gray1网络结构与FPGA适配说明.md,§2–4、6–9、11 冻结接口与步骤,Pose21 Gray1 网络架构与 FPGA 适配说明,现行,docs/class-21/architecture/README.md 的机器合同及 09.25 单图参考,docs/class-21/architecture/Pose21_Gray1网络结构与FPGA适配说明.md
+docs/class-21/architecture/Pose21_Gray1网络结构与FPGA适配说明.md,§5 旧 PPT 对照,Pose21 Gray1 网络架构与 FPGA 适配说明,历史,与当前 Gray1 结构逐项对照；保留旧版背景,docs/class-21/architecture/Pose21_Gray1网络结构与FPGA适配说明.md
+docs/class-21/architecture/Pose21_Gray1网络结构与FPGA适配说明.md,§10 未决字段,Pose21 Gray1 网络架构与 FPGA 适配说明,待核实,板端参数以匹配的 RTL／驱动和双方确认结果为据,docs/class-21/architecture/README.md
+docs/class-21/architecture/README.md,21 类模型专题、规则或证据导航,网络架构与硬件接口,现行,docs/class-21/AGENTS.md、docs/platform/SOURCES.md 按模型/数据身份区分专题和平台,docs/class-21/architecture/README.md
+docs/class-21/knowledge/01_YOLO_Gray1与量化基础.md,21 类模型专题、规则或证据导航,YOLO、Gray1 与量化基础,现行,docs/class-21/AGENTS.md、docs/platform/SOURCES.md 按模型/数据身份区分专题和平台,docs/class-21/knowledge/01_YOLO_Gray1与量化基础.md
+docs/class-21/knowledge/02_21类目标数据与输入预处理.md,21 类模型专题、规则或证据导航,21 类目标数据与输入预处理,现行,docs/class-21/AGENTS.md、docs/platform/SOURCES.md 按模型/数据身份区分专题和平台,docs/class-21/knowledge/02_21类目标数据与输入预处理.md
+docs/class-21/knowledge/03_训练评估量化与FPGA流程.md,21 类模型专题、规则或证据导航,训练、评估、量化与 FPGA 流程,现行,docs/class-21/AGENTS.md、docs/platform/SOURCES.md 按模型/数据身份区分专题和平台,docs/class-21/knowledge/03_训练评估量化与FPGA流程.md
+docs/class-21/knowledge/20261028_地理特征点KPTS量化平台升级计划.md,§1–4、5.1–5.4、6,地理特征点定位：量化平台 KPTS 评价升级计划,现行,按 §13–17 已实施的版本与合同解释；§5.4 是候选指标定义,docs/class-21/knowledge/20261028_地理特征点KPTS量化平台升级计划.md
+docs/class-21/knowledge/20261028_地理特征点KPTS量化平台升级计划.md,§7–12 的初始计划与旧行为,地理特征点定位：量化平台 KPTS 评价升级计划,历史,§13–17 已记录后续部署和验证，原方案按撰写时点阅读,docs/class-21/knowledge/20261028_地理特征点KPTS量化平台升级计划.md
+docs/class-21/knowledge/20261028_地理特征点KPTS量化平台升级计划.md,§9.2、11、17 末的业务与硬件门槛,地理特征点定位：量化平台 KPTS 评价升级计划,待核实,候选任务已有数值，业务方和硬件方尚需批准阈值与提供实机证据,docs/platform/OPEN_QUESTIONS.md
+docs/class-21/knowledge/20261028_地理特征点KPTS量化平台升级计划.md,§13–17 的分阶段实测,地理特征点定位：量化平台 KPTS 评价升级计划,现行,10.28–29 候选批次软件证据，范围限所述模型和任务,docs/class-21/knowledge/20261028_地理特征点KPTS量化平台升级计划.md
+docs/class-21/knowledge/20261028_地理特征点KPTS量化平台升级计划.md,§13.7、14.6 的阶段性待办,地理特征点定位：量化平台 KPTS 评价升级计划,历史,§17 后续任务已产生候选全 500 结果；当时待办保留原日期,docs/class-21/knowledge/20261028_地理特征点KPTS量化平台升级计划.md
+docs/class-21/knowledge/AGENTS.md,目录约束,知识库写作,现行,根 AGENTS.md 及上级目录规则限定读取范围、原件保护和操作授权,docs/class-21/knowledge/AGENTS.md
+docs/class-21/knowledge/README.md,21 类模型专题、规则或证据导航,项目知识库,现行,docs/class-21/AGENTS.md、docs/platform/SOURCES.md 按模型/数据身份区分专题和平台,docs/class-21/knowledge/README.md
+docs/class-21/operations/AGENTS.md,目录约束,运维资料维护,现行,根 AGENTS.md 及上级目录规则限定读取范围、原件保护和操作授权,docs/class-21/operations/AGENTS.md
+docs/class-21/operations/README.md,21 类模型专题、规则或证据导航,运维与执行资料,现行,docs/class-21/AGENTS.md、docs/platform/SOURCES.md 按模型/数据身份区分专题和平台,docs/class-21/operations/README.md
+docs/class-21/operations/prompts/21类Gray1_NAS归档与恢复资料精简_AGENT提示词.md,21 类模型专题、规则或证据导航,归档、恢复与新数据任务模板,现行,docs/class-21/AGENTS.md、docs/platform/SOURCES.md 按模型/数据身份区分专题和平台,docs/class-21/operations/prompts/21类Gray1_NAS归档与恢复资料精简_AGENT提示词.md
+docs/class-21/operations/prompts/README.md,21 类模型专题、规则或证据导航,专用模板存放位置,现行,docs/class-21/AGENTS.md、docs/platform/SOURCES.md 按模型/数据身份区分专题和平台,docs/class-21/operations/prompts/README.md
+docs/class-21/operations/runs/20261017-h200-gray1-main-integration.md,当次执行与边界,H200 Gray1 main 整合分支交付记录,现行,docs/class-21/operations/runs/README.md 按日期列出仍可用的凭证；保留前置条件和例外,docs/class-21/operations/runs/README.md
+docs/class-21/operations/runs/20261017-h200-gray1-main-integration.md,旧标签、当时状态或操作步骤,H200 Gray1 main 整合分支交付记录,历史,docs/archive/2026-10-operations-history/CLOSEOUT.md 原文原位保留；后续操作需按现行任务卡,docs/agent/RUNBOOK.md
+docs/class-21/operations/runs/20261018-h200-main-only.md,当次执行与边界,H200 分支同步与仅保留 main 完成记录,现行,docs/class-21/operations/runs/README.md 按日期列出仍可用的凭证；保留前置条件和例外,docs/class-21/operations/runs/README.md
+docs/class-21/operations/runs/20261018-h200-main-only.md,旧标签、当时状态或操作步骤,H200 分支同步与仅保留 main 完成记录,历史,docs/archive/2026-10-operations-history/CLOSEOUT.md 原文原位保留；后续操作需按现行任务卡,docs/agent/RUNBOOK.md
+docs/class-21/operations/runs/20261020-5090-assets-restore.md,当次执行与边界,2026-10-20：5090 运行依赖、挂载与资产恢复,现行,docs/class-21/operations/runs/README.md 按日期列出仍可用的凭证；保留前置条件和例外,docs/class-21/operations/runs/README.md
+docs/class-21/operations/runs/20261020-5090-assets-restore.md,旧标签、当时状态或操作步骤,2026-10-20：5090 运行依赖、挂载与资产恢复,历史,docs/archive/2026-10-operations-history/CLOSEOUT.md 原文原位保留；后续操作需按现行任务卡,docs/agent/RUNBOOK.md
+docs/class-21/operations/runs/20261020-5090-cl01-02-bootstrap.md,当次执行与边界,2026-10-20：5090 登录、容量检查与 CL01_02 源码初始化,现行,docs/class-21/operations/runs/README.md 按日期列出仍可用的凭证；保留前置条件和例外,docs/class-21/operations/runs/README.md
+docs/class-21/operations/runs/20261020-5090-cl01-02-bootstrap.md,旧标签、当时状态或操作步骤,2026-10-20：5090 登录、容量检查与 CL01_02 源码初始化,历史,docs/archive/2026-10-operations-history/CLOSEOUT.md 原文原位保留；后续操作需按现行任务卡,docs/agent/RUNBOOK.md
+docs/class-21/operations/runs/20261020-5090-smoke-connectivity-blocked.md,当次执行与边界,2026-10-20：5090 预处理与 GPU 烟测连接阻塞,现行,docs/class-21/operations/runs/README.md 按日期列出仍可用的凭证；保留前置条件和例外,docs/class-21/operations/runs/README.md
+docs/class-21/operations/runs/20261020-5090-smoke-connectivity-blocked.md,旧标签、当时状态或操作步骤,2026-10-20：5090 预处理与 GPU 烟测连接阻塞,历史,docs/archive/2026-10-operations-history/CLOSEOUT.md 原文原位保留；后续操作需按现行任务卡,docs/agent/RUNBOOK.md
+docs/class-21/operations/runs/20261021-5090-eval462-quantization.md,当次执行与边界,2026-10-21：5090 eval462 回归与重新量化,现行,docs/class-21/operations/runs/README.md 按日期列出仍可用的凭证；保留前置条件和例外,docs/class-21/operations/runs/README.md
+docs/class-21/operations/runs/20261021-5090-eval462-quantization.md,旧标签、当时状态或操作步骤,2026-10-21：5090 eval462 回归与重新量化,历史,docs/archive/2026-10-operations-history/CLOSEOUT.md 原文原位保留；后续操作需按现行任务卡,docs/agent/RUNBOOK.md
+docs/class-21/operations/runs/20261021-5090-preprocess-gpu-training.md,当次执行与边界,2026-10-21：5090 固定原图、GPU 与训练/续训烟测,现行,docs/class-21/operations/runs/README.md 按日期列出仍可用的凭证；保留前置条件和例外,docs/class-21/operations/runs/README.md
+docs/class-21/operations/runs/20261021-5090-preprocess-gpu-training.md,旧标签、当时状态或操作步骤,2026-10-21：5090 固定原图、GPU 与训练/续训烟测,历史,docs/archive/2026-10-operations-history/CLOSEOUT.md 原文原位保留；后续操作需按现行任务卡,docs/agent/RUNBOOK.md
+docs/class-21/operations/runs/AGENTS.md,目录约束,执行证据,现行,根 AGENTS.md 及上级目录规则限定读取范围、原件保护和操作授权,docs/class-21/operations/runs/AGENTS.md
+docs/class-21/operations/runs/README.md,21 类模型专题、规则或证据导航,已执行任务记录,现行,docs/class-21/AGENTS.md、docs/platform/SOURCES.md 按模型/数据身份区分专题和平台,docs/class-21/operations/runs/README.md
+docs/class-21/operations/runs/backup/AGENTS.md,目录约束,备份证据范围,现行,根 AGENTS.md 及上级目录规则限定读取范围、原件保护和操作授权,docs/class-21/operations/runs/backup/AGENTS.md
+docs/class-21/operations/runs/backup/README.md,21 类模型专题、规则或证据导航,备份运行记录,现行,docs/class-21/AGENTS.md、docs/platform/SOURCES.md 按模型/数据身份区分专题和平台,docs/class-21/operations/runs/backup/README.md
+docs/class-21/operations/runs/backup/docker-images/20261016/completion-report.md,当次执行与边界,H200 当前 Docker 镜像 NAS 归档完成记录,现行,docs/class-21/operations/runs/README.md 按日期列出仍可用的凭证；保留前置条件和例外,docs/class-21/operations/runs/README.md
+docs/class-21/operations/runs/backup/docker-images/20261016/completion-report.md,旧标签、当时状态或操作步骤,H200 当前 Docker 镜像 NAS 归档完成记录,历史,docs/archive/2026-10-operations-history/CLOSEOUT.md 原文原位保留；后续操作需按现行任务卡,docs/agent/RUNBOOK.md
+docs/class-21/operations/runs/backup/historical-r-only/20260925-local-data-cleanup/completion-report.md,当次执行与边界,旧 21 类 R-only 本地数据归档与清理完成报告,现行,docs/class-21/operations/runs/README.md 按日期列出仍可用的凭证；保留前置条件和例外,docs/class-21/operations/runs/README.md
+docs/class-21/operations/runs/backup/historical-r-only/20260925-local-data-cleanup/completion-report.md,旧标签、当时状态或操作步骤,旧 21 类 R-only 本地数据归档与清理完成报告,历史,docs/archive/2026-10-operations-history/CLOSEOUT.md 原文原位保留；后续操作需按现行任务卡,docs/agent/RUNBOOK.md
+docs/class-21/operations/runs/backup/raw-dataset/auto-landmark-Dataset-20260922-161828/completion-report.md,当次执行与边界,auto_landmark Dataset NAS 归档完成报告,现行,docs/class-21/operations/runs/README.md 按日期列出仍可用的凭证；保留前置条件和例外,docs/class-21/operations/runs/README.md
+docs/class-21/operations/runs/backup/raw-dataset/auto-landmark-Dataset-20260922-161828/completion-report.md,旧标签、当时状态或操作步骤,auto_landmark Dataset NAS 归档完成报告,历史,docs/archive/2026-10-operations-history/CLOSEOUT.md 原文原位保留；后续操作需按现行任务卡,docs/agent/RUNBOOK.md
+docs/class-21/operations/runs/backup/raw-dataset/auto-landmark-Dataset-20260922-161828/nas-docs/00_恢复说明_README.md,归档内说明、旧提示词,00_恢复说明_README,历史,备份凭证索引限制为对应 Dataset 快照；当时命令与授权不延续,docs/platform/01_NAS备份与环境恢复.md
+docs/class-21/operations/runs/backup/raw-dataset/auto-landmark-Dataset-20260922-161828/nas-docs/01_恢复_AGENT提示词.md,归档内说明、旧提示词,01_恢复_AGENT提示词,历史,备份凭证索引限制为对应 Dataset 快照；当时命令与授权不延续,docs/platform/01_NAS备份与环境恢复.md
+docs/class-21/operations/runs/image-cleanup/20261015-h200-intermediate-images/清理完成报告.md,当次执行与边界,H200 中间镜像清理记录,现行,docs/class-21/operations/runs/README.md 按日期列出仍可用的凭证；保留前置条件和例外,docs/class-21/operations/runs/README.md
+docs/class-21/operations/runs/image-cleanup/20261015-h200-intermediate-images/清理完成报告.md,旧标签、当时状态或操作步骤,H200 中间镜像清理记录,历史,docs/archive/2026-10-operations-history/CLOSEOUT.md 原文原位保留；后续操作需按现行任务卡,docs/agent/RUNBOOK.md
+docs/class-21/operations/tools/README.md,21 类模型专题、规则或证据导航,归档工具,现行,docs/class-21/AGENTS.md、docs/platform/SOURCES.md 按模型/数据身份区分专题和平台,docs/class-21/operations/tools/README.md
+docs/class-21/reports/AGENTS.md,目录约束,实验材料维护,现行,根 AGENTS.md 及上级目录规则限定读取范围、原件保护和操作授权,docs/class-21/reports/AGENTS.md
+docs/class-21/reports/README.md,21 类模型专题、规则或证据导航,实验报告与附件,现行,docs/class-21/AGENTS.md、docs/platform/SOURCES.md 按模型/数据身份区分专题和平台,docs/class-21/reports/README.md
+docs/class-21/reports/current/20260920_Pose21_Gray1_训练测试标定与量化完整报告.md,固定实验报告,Pose21 Gray1 训练、测试、标定与量化完整报告,现行,docs/class-21/reports/current/README.md 逐项给出样本、日期及验收边界；结果留在原报告,docs/class-21/reports/current/20260920_Pose21_Gray1_训练测试标定与量化完整报告.md
+docs/class-21/reports/current/20260925_Pose21_Gray1_单图逐层输入输出导出试验.md,固定实验报告,Pose21 Gray1 单张图片逐层输入输出导出试验,现行,docs/class-21/reports/current/README.md 逐项给出样本、日期及验收边界；结果留在原报告,docs/class-21/reports/current/20260925_Pose21_Gray1_单图逐层输入输出导出试验.md
+docs/class-21/reports/current/20261012_Pose21_500张原始测试集生成与测试记录.md,固定实验报告,Pose21 500 张原始测试集生成与测试记录,现行,docs/class-21/reports/current/README.md 逐项给出样本、日期及验收边界；结果留在原报告,docs/class-21/reports/current/20261012_Pose21_500张原始测试集生成与测试记录.md
+docs/class-21/reports/current/20261012_Pose21_500张原始测试集生成与测试记录.md,10.18 空间关联与 10.19 共同正确目标统计,Pose21 500 张原始测试集生成与测试记录,现行,docs/platform/OPEN_QUESTIONS.md 明确保留两种统计方法，仅在各自分母下解释,docs/class-21/reports/current/20261012_Pose21_500张原始测试集生成与测试记录.md
+docs/class-21/reports/current/AGENTS.md,目录约束,当前报告范围,现行,根 AGENTS.md 及上级目录规则限定读取范围、原件保护和操作授权,docs/class-21/reports/current/AGENTS.md
+docs/class-21/reports/current/README.md,21 类模型专题、规则或证据导航,当前模型的实验依据,现行,docs/class-21/AGENTS.md、docs/platform/SOURCES.md 按模型/数据身份区分专题和平台,docs/class-21/reports/current/README.md
+docs/operations/AGENTS.md,目录约束,平台运维导航,现行,根 AGENTS.md 及上级目录规则限定读取范围、原件保护和操作授权,docs/operations/AGENTS.md
+docs/operations/README.md,导航、模板或维护规则,日常平台运维入口,现行,docs/platform/SOURCES.md 与根 AGENTS.md 约定人类、Agent 和平台正文职责,docs/operations/README.md
+docs/platform/01_NAS备份与环境恢复.md,§2–7 身份、归档与恢复约定,Pose21 Gray1 NAS 备份与环境恢复,现行,docs/platform/SOURCES.md 指定资产与清单详细来源；绑定各自归档时点,docs/platform/01_NAS备份与环境恢复.md
+docs/platform/01_NAS备份与环境恢复.md,§3.7 旧快照地址、§8 恢复缺口,Pose21 Gray1 NAS 备份与环境恢复,待核实,11.10 路径观察未确认旧快照新地址，尚需完整隔离恢复证据,docs/platform/OPEN_QUESTIONS.md
+docs/platform/02_H200训练测试推理与量化运行环境.md,§1–8 环境、构建和限定烟测,H200 训练、测试、推理与量化运行环境,现行,docs/platform/SOURCES.md；按 10.16/20/21 的解释器、镜像及任务条件,docs/platform/02_H200训练测试推理与量化运行环境.md
+docs/platform/02_H200训练测试推理与量化运行环境.md,§5–7 中的早期 H200 ready 结果,H200 训练、测试、推理与量化运行环境,历史,10.28 观测和 10.29 部署证据见 §9；旧失败保留,docs/platform/02_H200训练测试推理与量化运行环境.md
+docs/platform/02_H200训练测试推理与量化运行环境.md,§9 两次发布的实际观测,H200 训练、测试、推理与量化运行环境,现行,docs/class-21/knowledge/20261028_地理特征点KPTS量化平台升级计划.md §14.4/17.3；按端点和时点解释,docs/platform/02_H200训练测试推理与量化运行环境.md
+docs/platform/02_H200训练测试推理与量化运行环境.md,持续就绪及完整隔离恢复,H200 训练、测试、推理与量化运行环境,待核实,docs/platform/OPEN_QUESTIONS.md,docs/platform/OPEN_QUESTIONS.md
+docs/platform/03_5090训练测试推理与量化运行环境.md,§5 实施清单、§8 状态、§9 限定使用说明,5090 训练、测试、推理与量化运行环境,现行,10.21 迁移清单及 docs/class-21/operations/runs/README.md；限定环境与参数,docs/platform/03_5090训练测试推理与量化运行环境.md
+docs/platform/03_5090训练测试推理与量化运行环境.md,P4.4 原迁移门禁,5090 训练、测试、推理与量化运行环境,历史,§1.1 的 10.21 用户决定取消此门禁；保留原编号与范围,docs/platform/03_5090训练测试推理与量化运行环境.md
+docs/platform/03_5090训练测试推理与量化运行环境.md,§5 未通过步骤、双向接管,5090 训练、测试、推理与量化运行环境,待核实,§5 的进度回写与 §8 的完成条件要求分项实证,docs/platform/03_5090训练测试推理与量化运行环境.md
+docs/platform/AGENTS.md,目录约束,平台文档,现行,根 AGENTS.md 及上级目录规则限定读取范围、原件保护和操作授权,docs/platform/AGENTS.md
+docs/platform/OPEN_QUESTIONS.md,尚待关闭的差异表,来源差异与待核对项,待核实,每项列有两方证据和关闭条件；结论由对应维护者核实,docs/platform/OPEN_QUESTIONS.md
+docs/platform/README.md,导航、模板或维护规则,平台 01–03 与主题分工,现行,docs/platform/SOURCES.md 与根 AGENTS.md 约定人类、Agent 和平台正文职责,docs/platform/README.md
+docs/platform/SOURCES.md,按主题查证据与日期,当前事实的维护来源,现行,docs/platform/SOURCES.md 与 docs/agent/RUNBOOK.md 的职责分工,docs/platform/SOURCES.md
+docs/reference/AGENTS.md,目录约束,参考文档边界,现行,根 AGENTS.md 及上级目录规则限定读取范围、原件保护和操作授权,docs/reference/AGENTS.md
+docs/reference/PERFORMANCE.md,通用方法与阅读入口,性能分析与优化,现行,docs/platform/SOURCES.md 将通用方法归 reference；具体环境和验收由专题正文维护,docs/reference/PERFORMANCE.md
+docs/reference/README.md,通用方法与阅读入口,按需参考,现行,docs/platform/SOURCES.md 将通用方法归 reference；具体环境和验收由专题正文维护,docs/reference/README.md
+docs/reference/RECOVERY.md,通用方法与阅读入口,H200 平台恢复手册,现行,docs/platform/SOURCES.md 将通用方法归 reference；具体环境和验收由专题正文维护,docs/reference/RECOVERY.md
+docs/reference/VISION_MODEL_QUANTIZATION_FPGA_PRIMER.md,通用方法与阅读入口,视觉模型、量化与 FPGA 部署基础,现行,docs/platform/SOURCES.md 将通用方法归 reference；具体环境和验收由专题正文维护,docs/reference/VISION_MODEL_QUANTIZATION_FPGA_PRIMER.md
+docs/reference/backup/README.md,通用方法与阅读入口,备份参考入口,现行,docs/platform/SOURCES.md 将通用方法归 reference；具体环境和验收由专题正文维护,docs/reference/backup/README.md
+outputs/AGENTS.md,目录约束,outputs 目录规则,现行,根 AGENTS.md 及上级目录规则限定读取范围、原件保护和操作授权,outputs/AGENTS.md
+outputs/README.md,附件类别、适用条件与旧引用,outputs 目录说明,现行,docs/class-21/reports/current/README.md 按报告精确引用；根 AGENTS.md 约束大附件读取,outputs/README.md
+outputs/class-21/20260920_063903_Pose21_Gray1_weight-only_accuracy_valida/README_bundle.md,绑定实验的附件说明,README_bundle,现行,docs/class-21/reports/current/README.md 与 outputs/class-21/README.md 限定模型、批次与附件用途；按外层索引登记,outputs/class-21/README.md
+outputs/class-21/20260920_063903_Pose21_Gray1_weight-only_accuracy_valida/input_manifest.md,绑定实验的附件说明,input_manifest,现行,docs/class-21/reports/current/README.md 与 outputs/class-21/README.md 限定模型、批次与附件用途；按外层索引登记,outputs/class-21/README.md
+outputs/class-21/20260920_063903_Pose21_Gray1_weight-only_accuracy_valida/results/layer_trace_agaier_047_view_18/README.md,绑定实验的附件说明,outputs/class-21/20260920_063903_Pose21_Gray1_weight-only_accuracy_valida/results/layer_trace_agaier_047_view_18 目录说明,现行,docs/class-21/reports/current/README.md 与 outputs/class-21/README.md 限定模型、批次与附件用途；按外层索引登记,outputs/class-21/README.md
+outputs/class-21/20260920_063903_Pose21_Gray1_weight-only_accuracy_valida/results/layer_trace_agaier_047_view_18_txt/README_source.before_T32_NC32.md,旧说明或分析工作底稿,README_source.before_T32_NC32,历史,outputs/README.md 的逐项分类、报告和冻结包映射；源件原位保存,outputs/class-21/README.md
+outputs/class-21/20260920_063903_Pose21_Gray1_weight-only_accuracy_valida/results/layer_trace_agaier_047_view_18_txt/README_source.before_png_clarification.md,旧说明或分析工作底稿,README_source.before_png_clarification,历史,outputs/README.md 的逐项分类、报告和冻结包映射；源件原位保存,outputs/class-21/README.md
+outputs/class-21/20260920_063903_Pose21_Gray1_weight-only_accuracy_valida/results/layer_trace_agaier_047_view_18_txt/README_source.md,绑定实验的附件说明,README_source,现行,docs/class-21/reports/current/README.md 与 outputs/class-21/README.md 限定模型、批次与附件用途；按外层索引登记,outputs/class-21/README.md
+outputs/class-21/AGENTS.md,目录约束,outputs/class-21 目录规则,现行,根 AGENTS.md 及上级目录规则限定读取范围、原件保护和操作授权,outputs/class-21/AGENTS.md
+outputs/class-21/FPGA_logs/README.md,绑定实验的附件说明,outputs/class-21/FPGA_logs 目录说明,现行,docs/class-21/reports/current/README.md 与 outputs/class-21/README.md 限定模型、批次与附件用途；按外层索引登记,outputs/class-21/README.md
+outputs/class-21/FPGA_logs/file_mapping.md,绑定实验的附件说明,file_mapping,现行,docs/class-21/reports/current/README.md 与 outputs/class-21/README.md 限定模型、批次与附件用途；按外层索引登记,outputs/class-21/README.md
+outputs/class-21/README.md,附件类别、适用条件与旧引用,outputs/class-21 目录说明,现行,docs/class-21/reports/current/README.md 按报告精确引用；根 AGENTS.md 约束大附件读取,outputs/class-21/README.md
+outputs/class-21/YOLO网络架构图_Pose21_Gray1_21类_更新版.pptx,绑定实验的附件说明,YOLO网络架构图_Pose21_Gray1_21类_更新版,现行,docs/class-21/reports/current/README.md 与 outputs/class-21/README.md 限定模型、批次与附件用途；按外层索引登记,outputs/class-21/README.md
+outputs/class-21/pose21-raw-gray-test500-20261012-v1/cam2000/CAMERA_BIN_ABI.md,绑定实验的附件说明,CAMERA_BIN_ABI,现行,docs/class-21/reports/current/README.md 与 outputs/class-21/README.md 限定模型、批次与附件用途；按外层索引登记,outputs/class-21/README.md
+outputs/fpga_gt_anchored/original_report.md,旧说明或分析工作底稿,original_report,历史,outputs/README.md 的逐项分类、报告和冻结包映射；源件原位保存,outputs/README.md
+outputs/fpga_gt_anchored/section.md,旧说明或分析工作底稿,section,历史,outputs/README.md 的逐项分类、报告和冻结包映射；源件原位保存,outputs/README.md
+outputs/fpga_pixel_statistics/report_original.md,旧说明或分析工作底稿,report_original,历史,outputs/README.md 的逐项分类、报告和冻结包映射；源件原位保存,outputs/README.md
+outputs/fpga_pixel_statistics/section.md,旧说明或分析工作底稿,section,历史,outputs/README.md 的逐项分类、报告和冻结包映射；源件原位保存,outputs/README.md
+outputs/fpga_stage_statistics/original_report.md,旧说明或分析工作底稿,original_report,历史,outputs/README.md 的逐项分类、报告和冻结包映射；源件原位保存,outputs/README.md
+outputs/fpga_stage_statistics/section.md,旧说明或分析工作底稿,section,历史,outputs/README.md 的逐项分类、报告和冻结包映射；源件原位保存,outputs/README.md
+rebuild/AGENTS.md,目录约束,重建材料规则,现行,根 AGENTS.md 及上级目录规则限定读取范围、原件保护和操作授权,rebuild/AGENTS.md
+rebuild/CURRENT_STATE.md,恢复、重建或备份资料入口,当前恢复状态入口,现行,rebuild/AGENTS.md 与 docs/platform/01_NAS备份与环境恢复.md 区分时点副本、操作方法和整套恢复,rebuild/CURRENT_STATE.md
+rebuild/README.md,恢复、重建或备份资料入口,环境恢复与重建,现行,rebuild/AGENTS.md 与 docs/platform/01_NAS备份与环境恢复.md 区分时点副本、操作方法和整套恢复,rebuild/README.md
+rebuild/REBUILD_GUIDE.md,恢复、重建或备份资料入口,当前环境重建指南,现行,rebuild/AGENTS.md 与 docs/platform/01_NAS备份与环境恢复.md 区分时点副本、操作方法和整套恢复,rebuild/REBUILD_GUIDE.md
+rebuild/data-backup/HISTORY.md,指定备份批次或审计时点,数据备份的历史与背景,历史,rebuild/data-backup/README.md 按资料时点与来源保留；覆盖范围以平台 01 为准,docs/platform/01_NAS备份与环境恢复.md
+rebuild/data-backup/PROMPTS.md,恢复、重建或备份资料入口,预存 Agent 提示词,现行,rebuild/AGENTS.md 与 docs/platform/01_NAS备份与环境恢复.md 区分时点副本、操作方法和整套恢复,rebuild/data-backup/PROMPTS.md
+rebuild/data-backup/README.md,恢复、重建或备份资料入口,数据备份与恢复资料,现行,rebuild/AGENTS.md 与 docs/platform/01_NAS备份与环境恢复.md 区分时点副本、操作方法和整套恢复,rebuild/data-backup/README.md
+rebuild/data-backup/RESTORE.md,恢复、重建或备份资料入口,数据恢复、解包与使用,现行,rebuild/AGENTS.md 与 docs/platform/01_NAS备份与环境恢复.md 区分时点副本、操作方法和整套恢复,rebuild/data-backup/RESTORE.md
+rebuild/data-backup/audit/20261110-nas-paths/README.md,指定备份批次或审计时点,2026-11-10 NAS 路径复查与文档补充,历史,rebuild/data-backup/README.md 按资料时点与来源保留；覆盖范围以平台 01 为准,docs/platform/01_NAS备份与环境恢复.md
+rebuild/data-backup/audit/20261110/README.md,指定备份批次或审计时点,2026-11-10 数据备份资料整理,历史,rebuild/data-backup/README.md 按资料时点与来源保留；覆盖范围以平台 01 为准,docs/platform/01_NAS备份与环境恢复.md
+rebuild/data-backup/evidence/nas-paths-20261110/README.md,指定备份批次或审计时点,2026-11-10 NAS 路径存在性观察,历史,rebuild/data-backup/README.md 按资料时点与来源保留；覆盖范围以平台 01 为准,docs/platform/01_NAS备份与环境恢复.md
+rebuild/data-backup/nas-docs/00_恢复说明_README.md,指定备份批次或审计时点,00_恢复说明_README,历史,rebuild/data-backup/README.md 按资料时点与来源保留；覆盖范围以平台 01 为准,docs/platform/01_NAS备份与环境恢复.md
+rebuild/data-backup/nas-docs/01_恢复_AGENT提示词.md,指定备份批次或审计时点,01_恢复_AGENT提示词,历史,rebuild/data-backup/README.md 按资料时点与来源保留；覆盖范围以平台 01 为准,docs/platform/01_NAS备份与环境恢复.md
+rebuild/data-backup/scripts/README.md,恢复、重建或备份资料入口,常用备份脚本快照,现行,rebuild/AGENTS.md 与 docs/platform/01_NAS备份与环境恢复.md 区分时点副本、操作方法和整套恢复,rebuild/data-backup/scripts/README.md
+rebuild/legacy/AGENTS.md,目录约束,rebuild/legacy 目录规则,现行,根 AGENTS.md 及上级目录规则限定读取范围、原件保护和操作授权,rebuild/legacy/AGENTS.md
+rebuild/legacy/README.md,恢复、重建或备份资料入口,rebuild/legacy 目录说明,现行,rebuild/AGENTS.md 与 docs/platform/01_NAS备份与环境恢复.md 区分时点副本、操作方法和整套恢复,rebuild/legacy/README.md
+rebuild/legacy/gray1-20260918/README.md,旧环境和验证材料,rebuild/legacy/gray1-20260918 目录说明,历史,rebuild/legacy/README.md 按 09.02 / 09.18 绑定旧环境，现用恢复路径从上级进入,rebuild/README.md
+rebuild/legacy/pre-gray1-20260902/README.md,旧环境和验证材料,rebuild/legacy/pre-gray1-20260902 目录说明,历史,rebuild/legacy/README.md 按 09.02 / 09.18 绑定旧环境，现用恢复路径从上级进入,rebuild/README.md
+rebuild/legacy/pre-gray1-20260902/REBUILD_GUIDE.md,旧环境和验证材料,REBUILD_GUIDE,历史,rebuild/legacy/README.md 按 09.02 / 09.18 绑定旧环境，现用恢复路径从上级进入,rebuild/README.md
+task-artifacts/20261113-earth-moon-relocation/README.md,迁移审计与回滚凭证,task-artifacts/20261113-earth-moon-relocation 目录说明,现行,docs/Earth_Moon/README.md 引用 11.13 审计；按原任务核验，保留日期,task-artifacts/20261113-earth-moon-relocation/README.md
+task-artifacts/20261113-earth-moon-relocation/before/AGENTS.md,11.13 迁移前副本,task-artifacts/20261113-earth-moon-relocation/before 目录规则,历史,task-artifacts/20261113-earth-moon-relocation/README.md 记录迁移前字节和回滚范围,docs/Earth_Moon/README.md
+task-artifacts/20261113-earth-moon-relocation/before/README.md,11.13 迁移前副本,task-artifacts/20261113-earth-moon-relocation/before 目录说明,历史,task-artifacts/20261113-earth-moon-relocation/README.md 记录迁移前字节和回滚范围,docs/Earth_Moon/README.md
+task-artifacts/20261113-earth-moon-relocation/before/docs/AGENTS.md,11.13 迁移前副本,task-artifacts/20261113-earth-moon-relocation/before/docs 目录规则,历史,task-artifacts/20261113-earth-moon-relocation/README.md 记录迁移前字节和回滚范围,docs/Earth_Moon/README.md
+task-artifacts/20261113-earth-moon-relocation/before/docs/HANDOFF.md,11.13 迁移前副本,HANDOFF,历史,task-artifacts/20261113-earth-moon-relocation/README.md 记录迁移前字节和回滚范围,docs/Earth_Moon/README.md
+task-artifacts/20261113-earth-moon-relocation/before/docs/README.md,11.13 迁移前副本,task-artifacts/20261113-earth-moon-relocation/before/docs 目录说明,历史,task-artifacts/20261113-earth-moon-relocation/README.md 记录迁移前字节和回滚范围,docs/Earth_Moon/README.md
+task-artifacts/20261113-earth-moon-relocation/before/docs/agent/CONTEXT.md,11.13 迁移前副本,CONTEXT,历史,task-artifacts/20261113-earth-moon-relocation/README.md 记录迁移前字节和回滚范围,docs/Earth_Moon/README.md
+task-artifacts/20261113-earth-moon-relocation/before/docs/class-21/knowledge/20261028_地理特征点KPTS量化平台升级计划.md,11.13 迁移前副本,20261028_地理特征点KPTS量化平台升级计划,历史,task-artifacts/20261113-earth-moon-relocation/README.md 记录迁移前字节和回滚范围,docs/Earth_Moon/README.md
+task-artifacts/20261113-earth-moon-relocation/before/docs/class-21/reports/README.md,11.13 迁移前副本,task-artifacts/20261113-earth-moon-relocation/before/docs/class-21/reports 目录说明,历史,task-artifacts/20261113-earth-moon-relocation/README.md 记录迁移前字节和回滚范围,docs/Earth_Moon/README.md
+task-artifacts/20261113-earth-moon-relocation/before/docs/class-21/reports/current/20261028_地月两类_dataset3-8_数据集与实验过程记录.md,11.13 迁移前副本,20261028_地月两类_dataset3-8_数据集与实验过程记录,历史,task-artifacts/20261113-earth-moon-relocation/README.md 记录迁移前字节和回滚范围,docs/Earth_Moon/README.md
+task-artifacts/20261113-earth-moon-relocation/before/docs/class-21/reports/current/README.md,11.13 迁移前副本,task-artifacts/20261113-earth-moon-relocation/before/docs/class-21/reports/current 目录说明,历史,task-artifacts/20261113-earth-moon-relocation/README.md 记录迁移前字节和回滚范围,docs/Earth_Moon/README.md
+task-artifacts/20261113-earth-moon-relocation/before/docs/dataset/csw/dataset3_8_experiment_notes.md,11.13 迁移前副本,dataset3_8_experiment_notes,历史,task-artifacts/20261113-earth-moon-relocation/README.md 记录迁移前字节和回滚范围,docs/Earth_Moon/README.md
+task-artifacts/20261113-earth-moon-relocation/before/rebuild/README.md,11.13 迁移前副本,task-artifacts/20261113-earth-moon-relocation/before/rebuild 目录说明,历史,task-artifacts/20261113-earth-moon-relocation/README.md 记录迁移前字节和回滚范围,docs/Earth_Moon/README.md
+task-artifacts/20261113-earth-moon-relocation/before/rebuild/data-backup/HISTORY.md,11.13 迁移前副本,HISTORY,历史,task-artifacts/20261113-earth-moon-relocation/README.md 记录迁移前字节和回滚范围,docs/Earth_Moon/README.md
+task-artifacts/20261113-earth-moon-relocation/before/rebuild/data-backup/README.md,11.13 迁移前副本,task-artifacts/20261113-earth-moon-relocation/before/rebuild/data-backup 目录说明,历史,task-artifacts/20261113-earth-moon-relocation/README.md 记录迁移前字节和回滚范围,docs/Earth_Moon/README.md
+task-artifacts/AGENTS.md,目录约束,task-artifacts 目录规则,现行,根 AGENTS.md 及上级目录规则限定读取范围、原件保护和操作授权,task-artifacts/AGENTS.md
+task-artifacts/README.md,快照范围,task-artifacts 目录说明,现行,docs/platform/OPEN_QUESTIONS.md,task-artifacts/README.md
+task-artifacts/README.md,原发布清单与本地副本完整性,task-artifacts 目录说明,待核实,10.19 对照原清单和文件集合存在差异，需确认复制范围,docs/platform/OPEN_QUESTIONS.md
+task-artifacts/gray1-20261016/NAS_README.md,10.16 构建快照,NAS_README,历史,task-artifacts/README.md 记录本地发布清单不完整；仅用于追溯对应版本,docs/platform/02_H200训练测试推理与量化运行环境.md
+task-artifacts/gray1-20261016/train-repo/AGENT.md,10.16 构建快照,AGENT,历史,task-artifacts/README.md 记录本地发布清单不完整；仅用于追溯对应版本,docs/platform/02_H200训练测试推理与量化运行环境.md
+task-artifacts/gray1-20261016/train-repo/README.md,10.16 构建快照,task-artifacts/gray1-20261016/train-repo 目录说明,历史,task-artifacts/README.md 记录本地发布清单不完整；仅用于追溯对应版本,docs/platform/02_H200训练测试推理与量化运行环境.md
+task-artifacts/gray1-20261016/train-repo/docs/agent/BACKUP_LOCATIONS.md,10.16 构建快照,BACKUP_LOCATIONS,历史,task-artifacts/README.md 记录本地发布清单不完整；仅用于追溯对应版本,docs/platform/02_H200训练测试推理与量化运行环境.md
+task-artifacts/gray1-20261016/train-repo/docs/agent/DATASET_CONTRACT.md,10.16 构建快照,DATASET_CONTRACT,历史,task-artifacts/README.md 记录本地发布清单不完整；仅用于追溯对应版本,docs/platform/02_H200训练测试推理与量化运行环境.md
+task-artifacts/gray1-20261016/train-repo/docs/agent/RELEASE_CHECKLIST.md,10.16 构建快照,RELEASE_CHECKLIST,历史,task-artifacts/README.md 记录本地发布清单不完整；仅用于追溯对应版本,docs/platform/02_H200训练测试推理与量化运行环境.md
+task-artifacts/gray1-20261016/train-repo/docs/agent/TRAINING_INTERFACE.md,10.16 构建快照,TRAINING_INTERFACE,历史,task-artifacts/README.md 记录本地发布清单不完整；仅用于追溯对应版本,docs/platform/02_H200训练测试推理与量化运行环境.md
+task-artifacts/gray1-20261016/train-repo/docs/agent/WHERE_TO_FIND_THINGS.md,10.16 构建快照,WHERE_TO_FIND_THINGS,历史,task-artifacts/README.md 记录本地发布清单不完整；仅用于追溯对应版本,docs/platform/02_H200训练测试推理与量化运行环境.md
+task-artifacts/gray1-20261016/train-repo/docs/human/01_DATA_PREPARATION.md,10.16 构建快照,01_DATA_PREPARATION,历史,task-artifacts/README.md 记录本地发布清单不完整；仅用于追溯对应版本,docs/platform/02_H200训练测试推理与量化运行环境.md
+task-artifacts/gray1-20261016/train-repo/docs/human/02_RUN_TRAINING.md,10.16 构建快照,02_RUN_TRAINING,历史,task-artifacts/README.md 记录本地发布清单不完整；仅用于追溯对应版本,docs/platform/02_H200训练测试推理与量化运行环境.md
+task-artifacts/gray1-20261016/train-repo/docs/human/03_TRAINING_CONFIGURATION.md,10.16 构建快照,03_TRAINING_CONFIGURATION,历史,task-artifacts/README.md 记录本地发布清单不完整；仅用于追溯对应版本,docs/platform/02_H200训练测试推理与量化运行环境.md
+task-artifacts/gray1-20261016/train-repo/docs/human/04_RESTORE_ENVIRONMENT.md,10.16 构建快照,04_RESTORE_ENVIRONMENT,历史,task-artifacts/README.md 记录本地发布清单不完整；仅用于追溯对应版本,docs/platform/02_H200训练测试推理与量化运行环境.md
+task-artifacts/gray1-20261016/train-repo/docs/human/05_BUILD_IMAGE.md,10.16 构建快照,05_BUILD_IMAGE,历史,task-artifacts/README.md 记录本地发布清单不完整；仅用于追溯对应版本,docs/platform/02_H200训练测试推理与量化运行环境.md
+tools/AGENTS.md,目录约束,工具使用边界,现行,根 AGENTS.md 及上级目录规则限定读取范围、原件保护和操作授权,tools/AGENTS.md
+tools/README.md,按任务查工具身份,工具身份总索引,现行,docs/agent/RUNBOOK.md 引用该索引；脚本是否随 Git 分发见版本管理,tools/README.md
+docs/platform/OPEN_QUESTIONS.md,已区分的身份,快照、发布与实验口径的区别,现行,本页关联原始证据，已按时点区分的条目继续供解释,docs/platform/OPEN_QUESTIONS.md
