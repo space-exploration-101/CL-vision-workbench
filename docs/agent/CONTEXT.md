@@ -4,15 +4,15 @@
 
 ## 最近记录的短摘要
 
-- 模型证据 09.20、09.25、10.12–19：当前冻结模型为 Pose21 Gray1，软件交付和工程分析不等于完整 FPGA 验收。[模型基线](topics/MODEL_BASELINE.md)
-- 环境与备份证据 10.16；本机 PT 临时 NAS 副本 10.20：四类环境资产已归档，恢复仍为 PARTIAL，服务就绪异常尚待后续验收。[运行环境](../platform/02_H200训练测试推理与量化运行环境.md)、[备份入口](topics/BACKUPS.md)
-- 源码证据 10.18/10.20：最新 main 与 H200 原运行工作区分离；5090 已克隆并固定到 H200 运行提交，未恢复完整环境或部署新 main。[REPOSITORIES](topics/REPOSITORIES.md)
-- 5090 的 `$HOME/CL01_02` 固定原图、PyTorch GPU 与适配训练/续训通过；10.21 eval462/cal462 正在执行，原 ORT 仅支持 CPU。用户取消 P4.4 的 6,600 张全量回归，当前 5/13、IN_PROGRESS；保留 AMP scale=1、显式 Gray1 输入和校准线程适配，服务与双向接管未验收。[计划](../platform/03_5090训练测试推理与量化运行环境.md)、[回归](../class-21/operations/runs/20261021-5090-eval462-quantization.md)、[主机](topics/HOSTS.md)
+- 21 类冻结版本与候选评价各有适用范围。查[模型基线](topics/MODEL_BASELINE.md)及[知识库的候选记录](../class-21/knowledge/README.md)；地月两类的报告另见下文。
+- 查 H200 就绪状态时按[运行环境的日期记录](../platform/02_H200训练测试推理与量化运行环境.md#h200-readiness)区分 ready、healthy 与当日资源；备份覆盖和未定位的旧快照查[备份入口](topics/BACKUPS.md)。
+- 三仓提交、后续未提交的部署改动与恢复版本查[源码身份](topics/REPOSITORIES.md)。5090 在 10.21 已有部分步骤通过；进度、限定配置与取消项见[迁移清单](../platform/03_5090训练测试推理与量化运行环境.md)。
 
 ## 本次只读需要的一份
 
 | 问题 | 入口 |
 |---|---|
+| 飞书任务要求什么、如何交回结论 | 从[团队知识与进度首页](https://jcnsicm0pivq.feishu.cn/wiki/EqLvwYKmfi9bMgkQfZncjb6snib)取得任务说明，按[接单与回填流程](../AGENT_GUIDE.md#task-handoff)核对输入 |
 | 主机、服务地址和路径 | [HOSTS](topics/HOSTS.md) |
 | 开发、运行、恢复源码区别 | [REPOSITORIES](topics/REPOSITORIES.md) |
 | 固定模型身份与相关实验 | [MODEL_BASELINE](topics/MODEL_BASELINE.md) |
